@@ -1,0 +1,10 @@
+{
+    "@@local":"ar",
+    "appTitle":"قياس ضغط الدم"
+    ,"connectedDevices":"الاجهزة المتصلة",
+    "addDevice":"اضافة جهاز",
+    "scanForDevices":"البحث عن اجهزة",
+    "pair":"اقران",
+    "pairing":"...جاري الاقران",
+    "pairedSuccess":"تم الاقران"
+}
